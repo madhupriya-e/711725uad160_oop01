@@ -3,25 +3,31 @@ class Date:
         self.day = day
         self.month = month
         self.year = year
-
     @classmethod
     def from_string(cls, text):
-        parts = text.split("/")
-        return cls(int(parts[0]), int(parts[1]), int(parts[2]))
-
+        day, month, year = text.split("-")
+        return cls(int(day), int(month), int(year))
     @staticmethod
     def is_leap(year):
         if year % 400 == 0:
             return True
-        if year % 100 == 0:
+        elif year % 100 == 0:
             return False
-        return year % 4 == 0
+        elif year % 4 == 0:
+            return True
+        else:
+            return False
 
     def describe(self):
         return f"{self.day:02d}/{self.month:02d}/{self.year}"
 
 
-d = Date.from_string("15/08/1947")
+    # @classmethod from_string(cls, text)
+    # @staticmethod is_leap(year)
+    # describe(self)
+
+
+d = Date.from_string("15-08-1947")
 print(d.describe())
 print(Date.is_leap(2000))
 print(Date.is_leap(1900))
