@@ -18,7 +18,7 @@ class Date:
         return year % 4 == 0
 
     def describe(self):
-        return f"{self.day}-{self.month}-{self.year}"
+        return f"{self.day:02d}/{self.month:02d}/{self.year}"
 
 
 d = Date.from_string("15/08/1947")
