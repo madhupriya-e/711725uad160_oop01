@@ -27,6 +27,9 @@ class Book(Item):
     def loan_days(self):
         return 14
 
+    def __repr__(self):
+        return f"Book({self.title!r}, {self.author!r}, {self._copies!r})"
+
     @classmethod
     def from_line(cls, line):
         title, author, copies = line.split(";")
