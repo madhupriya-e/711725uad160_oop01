@@ -1,22 +1,21 @@
+
 class Member:
-    def __init__(self, name, max_books=3):
+
+    def __init__(self, name, max_books):
         self.name = name
         self.max_books = max_books
-        self._books = []
+        self.borrowed_books = []
 
-    @property
-    def max_books(self):
-        return self._max_books
+    def borrow_book(self, book):
+        if len(self.borrowed_books) < self.max_books and book.available:
+            self.borrowed_books.append(book)
+            book.available = False
+            return True
+        return False
 
-    @max_books.setter
-    def max_books(self, value):
-        if value < 1 or value > 10:
-            raise ValueError("max_books must be between 1 and 10")
-        self._max_books = value
-
-    @property
-    def books(self):
-        return tuple(self._books)
-
-    def can_borrow(self):
-        return len(self._books) < self.max_books
+    def return_book(self, book):
+        if book in self.borrowed_books:
+            self.borrowed_books.remove(book)
+            book.available = True
+            return True
+        return False
