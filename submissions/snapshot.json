@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:35:35Z",
+  "generated_at": "2026-12-17T08:52:47Z",
   "installation_id": "69b669f9-8cc1-4e2b-8a6b-574a77dc534e",
   "integrity_flags": [],
-  "log_head_hash": "8d1c8e507942940e3cebe0e16553ace11f4d7ec1874104f39b5c5bad866a97c0",
-  "log_head_seq": 32,
-  "previous_commit": "4e1ac93c87e986619175d64d5bec581ea1fb694e",
-  "previous_snapshot_hash": "1e1832851b165581328cbc444d6d7c69d1c19d9bc6f59908c32e448b44531a51",
+  "log_head_hash": "4e50e1dc825f489c9ff37a2508146f5884af09ee61f0765a9b3f3b29e18b438f",
+  "log_head_seq": 37,
+  "previous_commit": "48a416fd5d768225e83016e9598a8f0bb8de2acb",
+  "previous_snapshot_hash": "0de2895880a4a31b04cce2b4e2ddef3a56448a2ac05b11107080d582408c3bde",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "e35f416a-e693-45c7-9a89-c49d13f07af0",
+  "snapshot_id": "6edfccb5-a2be-4935-98b4-53b2468b31e1",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -199,9 +199,12 @@
           },
           {
             "activity_id": "m2-fill-property",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-fix-shared-list",
@@ -220,9 +223,12 @@
           },
           {
             "activity_id": "m2-match-methods",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 4
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-predict-class-attr",
@@ -235,15 +241,21 @@
           },
           {
             "activity_id": "m2-predict-mangling",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-predict-readonly",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-safe-account",
@@ -253,9 +265,12 @@
           },
           {
             "activity_id": "m2-temperature",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-underscore",
@@ -267,7 +282,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 3,
+        "activities_passed": 8,
         "activities_total": 14,
         "best_assessment": null,
         "module_id": "m2-encapsulation"
@@ -677,12 +692,14 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 103
+    "xp_total": 138
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
     "work/m1-classes-objects/m1-fix-self.py",
     "work/m1-classes-objects/m1-rectangle.py",
-    "work/m2-encapsulation/m2-fix-shared-list.py"
+    "work/m2-encapsulation/m2-date.py",
+    "work/m2-encapsulation/m2-fix-shared-list.py",
+    "work/m2-encapsulation/m2-temperature.py"
   ]
 }
