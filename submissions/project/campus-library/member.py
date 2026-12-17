@@ -1,21 +1,16 @@
 
 class Member:
-
-    def __init__(self, name, max_books):
+    def __init__(self, name, limit=3):
         self.name = name
-        self.max_books = max_books
-        self.borrowed_books = []
+        self.limit = limit
+        self._books = []
 
-    def borrow_book(self, book):
-        if len(self.borrowed_books) < self.max_books and book.available:
-            self.borrowed_books.append(book)
-            book.available = False
-            return True
-        return False
+    @property
+    def books(self):
+        return self._books
 
-    def return_book(self, book):
-        if book in self.borrowed_books:
-            self.borrowed_books.remove(book)
-            book.available = True
-            return True
-        return False
+    def can_borrow(self):
+        return len(self._books) < self.limit
+
+    def record(self, item):
+        self._books.append(item)
